@@ -118,6 +118,11 @@ de_to_en = {
 while True:
     user_word = input("Enter a German word: ").lower()
 
+#Check if the user wants to quit
+    if user_word == "exit":
+        print("Tschuess! Thanks for using the dictionary.")
+        break  # This stops the loop
+
 #Checking the printing translation:
     if user_word in de_to_en:
         print("The English meaning of this: " + de_to_en[user_word])
