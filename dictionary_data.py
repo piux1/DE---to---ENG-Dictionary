@@ -115,12 +115,12 @@ de_to_en = {
     "traurig": "sad"
 }
 # Asking the user for a word
-user_word = input("Enter a German word: ").lower()
+while True:
+    user_word = input("Enter a German word: ").lower()
 
 #Checking the printing translation:
-if user_word in de_to_en:
-    print("The English meaning of this: " + de_to_en[user_word])
-else:
-    print("Sorry, we don't have the word in our Dictionary yet!")
-    
+    if user_word in de_to_en:
+        print("The English meaning of this: " + de_to_en[user_word])
+    else:
+        print("Sorry, we don't have the word in our Dictionary yet!")
           
